@@ -252,6 +252,65 @@ export const flowGroups: FlowGroup[] = [
     ],
   },
   {
+    category: "Wallets — Direct Payment",
+    blurb:
+      "Google Pay, Apple Pay and PayPal taken on a merchant-hosted checkout through the Direct Payment API.",
+    flows: [
+      {
+        title: "Google Pay — Direct Payment",
+        description:
+          "Google Pay button on the TechGear checkout; gateway decrypts the token and processes PAY.",
+        url: "https://googlepay-direct.vercel.app",
+        techgear: true,
+        inDevelopment: true,
+      },
+      {
+        title: "Apple Pay — Direct Payment",
+        description:
+          "Apple Pay on the web with merchant validation; gateway decrypts the token and processes PAY. Safari on Apple devices.",
+        url: "https://applepay-direct.vercel.app",
+        techgear: true,
+        inDevelopment: true,
+      },
+      {
+        title: "PayPal — Direct Payment",
+        description:
+          "PayPal Browser Payment: initiate, approve on PayPal, confirm on the merchant site.",
+        url: "https://paypal-direct.vercel.app",
+        techgear: true,
+        inDevelopment: true,
+      },
+    ],
+  },
+  {
+    category: "Payment Plans",
+    blurb: "Installment and deferred payment plans through Direct Payment and Hosted Checkout.",
+    flows: [
+      {
+        title: "Payment Plans — Direct Payment + Hosted Checkout",
+        description:
+          "Find qualifying plans with Payment Options Inquiry and pay with an offer ID, or let the payer pick a plan on the Payment Page.",
+        url: "https://payment-plans-demo.vercel.app",
+        techgear: true,
+        inDevelopment: true,
+      },
+    ],
+  },
+  {
+    category: "RuPay (India)",
+    blurb: "RuPay payments with NPCI OTP authentication through Direct Payment and Hosted Checkout.",
+    flows: [
+      {
+        title: "RuPay — Direct Payment + Hosted Checkout",
+        description:
+          "Authentication API with OTP on the merchant page or the bank page, then PAY; or the same payment on the Payment Page.",
+        url: "https://rupay-demo.vercel.app",
+        techgear: true,
+        inDevelopment: true,
+      },
+    ],
+  },
+  {
     category: "Integration Videos",
     blurb: "Walkthrough videos for integrations without a live demo here.",
     flows: [
