@@ -262,7 +262,6 @@ export const flowGroups: FlowGroup[] = [
           "Google Pay button on the TechGear checkout; gateway decrypts the token and processes PAY.",
         url: "https://googlepay-direct.vercel.app",
         techgear: true,
-        inDevelopment: true,
       },
       {
         title: "Apple Pay — Direct Payment",
@@ -292,7 +291,6 @@ export const flowGroups: FlowGroup[] = [
           "Find qualifying plans with Payment Options Inquiry and pay with an offer ID, or let the payer pick a plan on the Payment Page.",
         url: "https://payment-plans-demo.vercel.app",
         techgear: true,
-        inDevelopment: true,
       },
     ],
   },
